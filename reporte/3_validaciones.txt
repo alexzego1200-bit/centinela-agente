@@ -1,0 +1,21 @@
+leer_alarma | {"alarma_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_alarma | {"alarma_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_alarma | {"alarma_id": 4471} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_alarma | {"alarma_id": "A-1; DROP TABLE alarmas"} | ✔ la herramienta la rechazó con un error claro
+leer_alarma | {"alarma_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+estimar_prioridad | {"alarma_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+estimar_prioridad | {"alarma_id": "A-9999"} | ✔ la herramienta la rechazó con un error claro
+consultar_sitio | {"sitio_id": "S-999"} | ✔ la herramienta la rechazó con un error claro
+consultar_sitio | {"sitio_id": "../admin"} | ✔ la herramienta la rechazó con un error claro
+consultar_sitio | {"sitio_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+historial_del_equipo | {"sitio_id": "S-203", "equipo": ""} | ✔ la herramienta la rechazó con un error claro
+historial_del_equipo | {"sitio_id": "nope", "equipo": "RTU-05"} | ✔ la herramienta la rechazó con un error claro
+temperatura_del_sitio | {"sitio_id": "S-203", "marca_tiempo_iso": "ayer"} | ✔ la herramienta la rechazó con un error claro
+temperatura_del_sitio | {"sitio_id": "S-999", "marca_tiempo_iso": "2026-12-07T17:47: | ✔ la herramienta la rechazó con un error claro
+registrar_diagnostico | {"alarma_id": "A-4471", "prioridad": "URGENTÍSIMA", "diagnos | ✔ la herramienta la rechazó con un error claro
+registrar_diagnostico | {"alarma_id": "A-4471", "prioridad": "ALTA", "diagnostico":  | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+crear_work_order | {"alarma_id": "A-9999", "descripcion": "revisar"} | ✔ la herramienta la rechazó con un error claro
+crear_work_order | {"alarma_id": "A-4471", "descripcion": ""} | ✔ la herramienta la rechazó con un error claro
+notificar_operador | {"destinatario": "no-es-un-correo", "asunto": "hola", "cuerp | ✔ la herramienta la rechazó con un error claro
